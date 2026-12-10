@@ -73,16 +73,16 @@ modules:
         filename: grok-bot.deb
         only-arches:
           - x86_64
-        url: https://downloads.cursor.com/grokbot/stable/fd3906fbeb1f383346b9c167b2b22d40422251d0/linux/x64/grok-bot_1.9.0_amd64.deb
-        sha256: 2bfd728e4c40b85e7fcc214a29063266cf944e20efbb950bcac75e7875bc9224
-        size: 119703952
+        url: https://downloads.cursor.com/grokbot/stable/62da397d7885f0055b58246b825462d375963faf/linux/x64/grok-bot_1.10.2_amd64.deb
+        sha256: ded5df465a6a15430694fd56d974b42f6ec77f5b41e5ff32864e706808ba7bd0
+        size: 120181612
       - type: extra-data
         filename: grok-bot.deb
         only-arches:
           - aarch64
-        url: https://downloads.cursor.com/grokbot/stable/fd3906fbeb1f383346b9c167b2b22d40422251d0/linux/arm64/grok-bot_1.9.0_arm64.deb
-        sha256: 56331486a9c5b34052aeb78df62c2ebdbbfcb3a7a1c65b00488b16dd3862e082
-        size: 115734804
+        url: https://downloads.cursor.com/grokbot/stable/62da397d7885f0055b58246b825462d375963faf/linux/arm64/grok-bot_1.10.2_arm64.deb
+        sha256: 2cfaefdf79ae54e3fce2807194cbe62ad437677be775963ddf2c2488d0931a0b
+        size: 116216796
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
