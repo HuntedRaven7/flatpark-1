@@ -38,9 +38,9 @@ modules:
         filename: decks.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/tuna-os/gtk-office-suite/releases/download/v2.1.126/decks-x86_64.tar.gz
-        sha256: 383b3546bf34cb3a1cb4ccb15062b585151c100bc7d3c332c9aaff847bcefab2
-        size: 3903050
+        url: https://github.com/tuna-os/gtk-office-suite/releases/download/v2.1.130/decks-x86_64.tar.gz
+        sha256: 9480a73bc77220bc4c8d3580f21062f890ba1b1842907e4f77c86a77aacc47cc
+        size: 3909881
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
