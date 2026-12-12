@@ -40,16 +40,18 @@ modules:
       # BEGIN MANAGED EXTRA-DATA
       - type: extra-data
         filename: delta.tar.gz
-        only-arches: [x86_64]
-        url: https://releases.delta.dev/releases/stable/0.31.2/delta-linux-x86_64.tar.gz
-        sha256: 9912616ae592e3150486a0b4be52a792f25e6941d30fcaedd05761aba9220961
-        size: 148010473
+        only-arches:
+          - x86_64
+        url: https://releases.delta.dev/releases/stable/0.32.3/delta-linux-x86_64.tar.gz
+        sha256: e99958a8219a83697d36a339201179bdaa0c5743a3f5f50942f4d66049958647
+        size: 140166053
       - type: extra-data
         filename: delta.tar.gz
-        only-arches: [aarch64]
-        url: https://releases.delta.dev/releases/stable/0.31.2/delta-linux-aarch64.tar.gz
-        sha256: 42f4d4d4587b445117af82281e2805c59522589230ae4c6c5749366305a7f6ae
-        size: 142960168
+        only-arches:
+          - aarch64
+        url: https://releases.delta.dev/releases/stable/0.32.3/delta-linux-aarch64.tar.gz
+        sha256: c27c5b45bbbc53a99a9627bfe2e20a56e18c8300a0b58045af2cf5a854984ea6
+        size: 134184987
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
