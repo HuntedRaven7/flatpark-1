@@ -40,9 +40,9 @@ modules:
         filename: kizamubeam.deb
         only-arches:
           - x86_64
-        url: https://github.com/KizamuBeam/kizamubeam/releases/download/v2.9.23/KizamuBeam_2.9.23_amd64.deb
-        sha256: cec4bf6c31ef1952772663a67986ee0eeb6ed5701831ef47846b9fb83e9fcdd7
-        size: 15799466
+        url: https://github.com/KizamuBeam/kizamubeam/releases/download/v2.9.26/KizamuBeam_2.9.26_amd64.deb
+        sha256: df6b2206d197b2fd2db8a61817d025ff9f27de9433fe08cfe9f8bcfc7a19306d
+        size: 15866718
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

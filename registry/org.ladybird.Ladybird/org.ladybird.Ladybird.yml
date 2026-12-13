@@ -61,16 +61,16 @@ modules:
         filename: ladybird.deb
         only-arches:
           - x86_64
-        url: https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.49.2-1~ubuntu24.04_amd64.deb
-        sha256: 894184306c1be05abd5a1d8802241c0c04f479b9c40a159b51e825f13d73e209
-        size: 75575008
+        url: https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.50.2-1~ubuntu24.04_amd64.deb
+        sha256: 0382b11a101752ab3662c0b031941625c42aaad6ab05a6a981132c55fb3d8be2
+        size: 77949508
       - type: extra-data
         filename: ladybird.deb
         only-arches:
           - aarch64
-        url: https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.49.2-1~ubuntu24.04_arm64.deb
-        sha256: 93f55515a273bda3789b65d6b6c2b7ae7981ba76fbe486aed4a64f944e48693c
-        size: 66008624
+        url: https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.50.2-1~ubuntu24.04_arm64.deb
+        sha256: b5566a850b24a0417ee6e2be0828230724a7284c0cb5c2d83c6ce2af68ff840f
+        size: 68846744
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

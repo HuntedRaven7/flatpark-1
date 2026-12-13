@@ -24,9 +24,9 @@ modules:
         filename: speech.zip
         only-arches:
           - x86_64
-        url: https://github.com/nyosegawa/speech.cpp/releases/download/v0.15.0/speech-0.15.0-linux-x64-cpu.zip
-        sha256: 00914e50b8e4656422e3618795ce694f7be4ce2940232ce02b4fc03d0d8ba7ce
-        size: 6953601
+        url: https://github.com/nyosegawa/speech.cpp/releases/download/v0.18.0/speech-0.18.0-linux-x64-cpu.zip
+        sha256: f1fa804d21357f9674d8ccf353c189d6dfabbb5770d8b66362f438589c1291b5
+        size: 7130928
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
