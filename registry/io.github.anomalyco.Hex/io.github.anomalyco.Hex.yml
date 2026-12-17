@@ -34,16 +34,16 @@ modules:
         filename: hex.deb
         only-arches:
           - x86_64
-        url: https://github.com/anomalyco/hex/releases/download/v3.7.0/hex-3.7.0-linux-x64.deb
-        sha256: 305440e11a2e9282f86fca9f3622072b05cf8ee4f71b2f42dd0781120a43f2a8
-        size: 52332740
+        url: https://github.com/anomalyco/hex/releases/download/v3.9.0/hex-3.9.0-linux-x64.deb
+        sha256: 22453c48d375523e56c1511b8de37c31a8623c07f9a56875cc6005b25d95562f
+        size: 57904946
       - type: extra-data
         filename: hex.deb
         only-arches:
           - aarch64
-        url: https://github.com/anomalyco/hex/releases/download/v3.7.0/hex-3.7.0-linux-arm64.deb
-        sha256: b9dec115c6f049f0b098bdeb367d3d67b16335e4e8a783b8979360a91859343c
-        size: 48887514
+        url: https://github.com/anomalyco/hex/releases/download/v3.9.0/hex-3.9.0-linux-arm64.deb
+        sha256: ec22ad156e50d3970bfcd0772896faf0385468a47ea381af7dd437c5823b06b5
+        size: 54451416
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
