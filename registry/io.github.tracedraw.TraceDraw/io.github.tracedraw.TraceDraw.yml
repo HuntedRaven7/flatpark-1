@@ -42,16 +42,16 @@ modules:
         filename: tracedraw.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/tracedraw/tracedraw/releases/download/v0.59.0/tracedraw-0.59.0-linux-x86_64.tar.gz
-        sha256: 4862038f719feea0cd3a11f323b8d248b914ff9f93d3616494b7d575c929fa82
-        size: 61424185
+        url: https://github.com/tracedraw/tracedraw/releases/download/v0.62.0/tracedraw-0.62.0-linux-x86_64.tar.gz
+        sha256: 43e322d29434e3f455dcae8da6dd520c79c2b6225ae21e30024969945225ecb5
+        size: 65734219
       - type: extra-data
         filename: tracedraw.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/tracedraw/tracedraw/releases/download/v0.59.0/tracedraw-0.59.0-linux-arm64.tar.gz
-        sha256: 92282763ae9917210d5635c4e4bd24dd0372d439908443ef6c570a431fc8d422
-        size: 60837962
+        url: https://github.com/tracedraw/tracedraw/releases/download/v0.62.0/tracedraw-0.62.0-linux-arm64.tar.gz
+        sha256: e4e0ff6953f15c929a96d78ee25ffaeb6b2db8db0a88f59010f7437257a9d018
+        size: 64720538
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

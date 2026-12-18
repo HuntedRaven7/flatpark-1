@@ -44,16 +44,16 @@ modules:
         filename: winc.deb
         only-arches:
           - x86_64
-        url: https://github.com/DEEIX-AI/Winc/releases/download/v0.2.719/Winc-0.2.719-linux-x64.deb
-        sha256: 3c4fdd0fa2929449f9e1cde2430b6cfca78c0d97a7b4f4efd2fa00ac7bdedca4
-        size: 9409492
+        url: https://github.com/DEEIX-AI/Winc/releases/download/v0.3.798/Winc-0.3.798-linux-x64.deb
+        sha256: c6a6d2e6e1fac682a907f16e91a567707456ed7965d967c2a866a4c3eeb5fb76
+        size: 11422796
       - type: extra-data
         filename: winc.deb
         only-arches:
           - aarch64
-        url: https://github.com/DEEIX-AI/Winc/releases/download/v0.2.719/Winc-0.2.719-linux-arm64.deb
-        sha256: cedb94fcfd695fc66e49b73a73d0a1b7d0aeee5a64f2ccc0bb83a4221805d642
-        size: 8688906
+        url: https://github.com/DEEIX-AI/Winc/releases/download/v0.3.798/Winc-0.3.798-linux-arm64.deb
+        sha256: eafaf1d2cd82de57fbf2361523e04418e1d157e4fa8db5cb96bdacbd84dd876c
+        size: 10571834
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
