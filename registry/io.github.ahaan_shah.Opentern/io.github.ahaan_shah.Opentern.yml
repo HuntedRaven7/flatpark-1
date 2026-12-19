@@ -31,16 +31,16 @@ modules:
         filename: opentern-x86_64.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/ahaan-shah/opentern/releases/download/v0.3.18/opentern-x86_64-unknown-linux-gnu.tar.gz
-        sha256: 0ee8671d7855b8955333cece993fd0fe2a2c9bd78365fd69d866fd5ead5d9df2
-        size: 22884564
+        url: https://github.com/ahaan-shah/opentern/releases/download/v0.3.28/opentern-x86_64-unknown-linux-gnu.tar.gz
+        sha256: 1482a7239625b646e0cf7b2f09994244ae6d325afd704bf0de5780331e5f1f47
+        size: 27804601
       - type: extra-data
         filename: opentern-aarch64.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/ahaan-shah/opentern/releases/download/v0.3.18/opentern-aarch64-unknown-linux-gnu.tar.gz
-        sha256: c1814c5c0ba953ad0c6d3f394895c7f4d204147acac433b9301a7eb9e69eb7cb
-        size: 21508103
+        url: https://github.com/ahaan-shah/opentern/releases/download/v0.3.28/opentern-aarch64-unknown-linux-gnu.tar.gz
+        sha256: 78b1fa00671ec0e7522b023d1538de75d7ae0276019eacabcdbe7ec804b06491
+        size: 26259594
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
