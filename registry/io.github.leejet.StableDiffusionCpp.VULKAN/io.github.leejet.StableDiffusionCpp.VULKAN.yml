@@ -27,9 +27,9 @@ modules:
         filename: sd.zip
         only-arches:
           - x86_64
-        url: https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1206-baf0da0/sd-master-baf0da0-bin-Linux-Ubuntu-26.04-x86_64-vulkan.zip
-        sha256: c5057a9f063061a54ca602fa96234f96e0012e439e65041499a8654ac434fb26
-        size: 50892991
+        url: https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1275-3bde50d/sd-master-3bde50d-bin-Linux-Ubuntu-24.04-x86_64-vulkan.zip
+        sha256: 23db4680166df7d096f56c76cc9d65fb80255abfa89cbe930d5d4333f2c24ff4
+        size: 48685765
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
