@@ -46,16 +46,16 @@ modules:
         filename: ginrose.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/nunreasonable/ginrose/releases/download/v26.1.0.0/ginrose-26.1.0.0-x86_64.tar.gz
-        sha256: 0e7ee50d16158cc44c09bc83e6d24dcc61ec27358d465439a47978b68472d286
-        size: 4278188
+        url: https://github.com/nunreasonable/ginrose/releases/download/v26.1.5.0/ginrose-26.1.5.0-x86_64.tar.gz
+        sha256: 58b0642382445d533f44195ada4555f24164e83c9bee51f3ec3df385c4898956
+        size: 7119119
       - type: extra-data
         filename: rosemary
         only-arches:
           - x86_64
-        url: https://github.com/nunreasonable/ginrose/releases/download/v26.1.0.0/rosemary-ginrose-x86_64
-        sha256: 1145b59bc585f82dd41a10cae0d0bf39208f4cb2bf2cf383196fe4d564dda473
-        size: 35746952
+        url: https://github.com/nunreasonable/ginrose/releases/download/v26.1.5.0/rosemary-ginrose-x86_64
+        sha256: 214a75f81d0ab609cf25fe7f529e4c13829aa8410148c19148f5884d939dea88
+        size: 39316784
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

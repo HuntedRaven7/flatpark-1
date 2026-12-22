@@ -54,9 +54,9 @@ modules:
         filename: nextai.deb
         only-arches:
           - x86_64
-        url: https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.81/NextAI.Translator_0.6.81_amd64.deb
-        sha256: c238c792bc246a64fa42a9281c3ef47d2c09a39bf1be4db41d201f3174a87456
-        size: 28601222
+        url: https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.85/NextAI.Translator_0.6.85_amd64.deb
+        sha256: b6f0cb9249ad2c2f02603e44cc08b9fbf16750f300895f820888354d647b2388
+        size: 28607622
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
