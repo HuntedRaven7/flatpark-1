@@ -41,16 +41,16 @@ modules:
         filename: immurok.deb
         only-arches:
           - x86_64
-        url: https://github.com/immurok/app-linux-rs/releases/download/v0.9.4/immurok_0.9.4-1_amd64.deb
-        sha256: 57a3a32eb9a16735e99aef54a95257f45ac7b2bce337eee13f3935211e7ca069
-        size: 8279044
+        url: https://github.com/immurok/app-linux-rs/releases/download/v0.9.6/immurok_0.9.6-1_amd64.deb
+        sha256: 140dce095f2a8ed9841bace1cef2f3752bd4093442acba61c27dba523ee660ea
+        size: 9554594
       - type: extra-data
         filename: immurok.deb
         only-arches:
           - aarch64
-        url: https://github.com/immurok/app-linux-rs/releases/download/v0.9.4/immurok_0.9.4-1_arm64.deb
-        sha256: d7887a9ed5f6b6e9294efbc4db561455d846c2fd8cb3a67ba3618185b9a90e45
-        size: 8230524
+        url: https://github.com/immurok/app-linux-rs/releases/download/v0.9.6/immurok_0.9.6-1_arm64.deb
+        sha256: 889ebe508e7a03be05fe13f45f6c9fbf7c7a677687b7a09aa8753da308d609fc
+        size: 9428366
       - type: extra-data
         filename: dbus_fast.whl
         only-arches:
