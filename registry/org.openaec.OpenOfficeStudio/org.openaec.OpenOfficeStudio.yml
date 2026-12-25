@@ -57,9 +57,9 @@ modules:
         filename: open-office-studio.deb
         only-arches:
           - x86_64
-        url: https://github.com/OpenAEC-Foundation/open-office-studio/releases/download/v2026.50.1/Open.Office.Studio_2026.50.1_amd64.deb
-        sha256: a8377e02d5fd23106bb9a24de258bdc4f6f6a3da5aa59c529cc91b088726537d
-        size: 74320360
+        url: https://github.com/OpenAEC-Foundation/open-office-studio/releases/download/v2026.52.2/Open.Office.Studio_2026.52.2_amd64.deb
+        sha256: e34e11b0c366e04ef73802fc068b278b1c06e76bccf19d98252c8f3d920e02bb
+        size: 74542798
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

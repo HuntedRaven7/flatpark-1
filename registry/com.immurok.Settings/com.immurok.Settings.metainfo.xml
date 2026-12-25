@@ -73,6 +73,10 @@
     <binary>immurok-gui</binary>
   </provides>
   <releases>
+    <release version="0.9.6" date="2026-12-23">
+      <url type="details">https://github.com/immurok/app-linux-rs/releases/tag/v0.9.6</url>
+      <description></description>
+    </release>
     <release version="0.9.4" date="2026-11-12">
       <url type="details">https://github.com/immurok/app-linux-rs/releases/tag/v0.9.4</url>
       <description></description>
