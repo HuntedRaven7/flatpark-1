@@ -41,16 +41,16 @@ modules:
         filename: mise.tar.xz
         only-arches:
           - x86_64
-        url: https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl.tar.xz
-        sha256: b2bd8eb4c719c861eded3611a2087f95ce24f2e2da37fa0e4f01342627231420
-        size: 36462908
+        url: https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-linux-x64-musl.tar.xz
+        sha256: bcfdeafafa98a487a0f1fe1c2383fb635a2f99fa6378066920fc70c7b5dcf717
+        size: 45481316
       - type: extra-data
         filename: mise.tar.xz
         only-arches:
           - aarch64
-        url: https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl.tar.xz
-        sha256: 4f72607a5dc3221b6437d985349fac055ffdda0db67fb5117c74ff6871cb5d6c
-        size: 37467760
+        url: https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-linux-arm64-musl.tar.xz
+        sha256: c263ed18dd17c75aa913bc478c4126604bf877d305e967a4e5bb278eeae5be34
+        size: 47194204
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
