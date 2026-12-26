@@ -75,16 +75,16 @@ modules:
         filename: alma.deb
         only-arches:
           - x86_64
-        url: https://github.com/yetone/alma-releases/releases/download/v0.4.1965/alma-0.4.1965-linux-amd64.deb
-        sha256: bd4db7708ecfcfedba9cb4d5f4c8673c9b9e2613abaccdc6938f898150755d98
-        size: 290542998
+        url: https://github.com/yetone/alma-releases/releases/download/v0.4.3113/alma-0.4.3113-linux-amd64.deb
+        sha256: 00bd0021e6c4ad3c943746ffd9a378f0cb9af282e196184dd88144b03346a11d
+        size: 300587054
       - type: extra-data
         filename: alma.deb
         only-arches:
           - aarch64
-        url: https://github.com/yetone/alma-releases/releases/download/v0.4.1965/alma-0.4.1965-linux-arm64.deb
-        sha256: 7e39dc7432ecba4852714f66d8d27ad446bc2beccd9771147f0877714d18f5aa
-        size: 279782556
+        url: https://github.com/yetone/alma-releases/releases/download/v0.4.3113/alma-0.4.3113-linux-arm64.deb
+        sha256: 31d2714d1777c9aedb3473b88b397308880ad4c11cf79a9af53dacfaabca47c9
+        size: 288255666
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

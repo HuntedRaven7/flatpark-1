@@ -39,9 +39,9 @@ modules:
         filename: zigzag.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/simpsoka/zigzag/releases/download/v0.1.19/ZigZag-0.1.19-x86_64-linux.tar.gz
-        sha256: 215a024e6a180020b90f74c39d73049479586cb8b8ae245100ed6da8238a3bcc
-        size: 29901766
+        url: https://github.com/simpsoka/zigzag/releases/download/v0.1.28/ZigZag-0.1.28-x86_64-linux.tar.gz
+        sha256: 4f540396466411e0093dc23634a15c684a14bb7b691df7aeb21561e175dd6fe3
+        size: 50541183
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
