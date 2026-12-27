@@ -62,9 +62,9 @@ modules:
         filename: cc-switch.deb
         only-arches:
           - x86_64
-        url: https://github.com/farion1231/cc-switch/releases/download/v4.0.51/CC-Switch-v4.0.51-Linux-x86_64.deb
-        sha256: a079d1b9b15d8b151e71480b552c4501fa4f0e858f74d7097728f8a16c8f0b4c
-        size: 22892822
+        url: https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-Linux-x86_64.deb
+        sha256: a87363afb526892d883d6a852e15d82c87c692f04bc57d0fb0dff7ffd93f9a13
+        size: 26493090
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
