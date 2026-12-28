@@ -58,16 +58,16 @@ modules:
         filename: open-3d-viewer.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/OpenAEC-Foundation/open-bim-suite/releases/download/v2026.49.1/open-3d-viewer_2026.49.1_linux-x64.tar.gz
-        sha256: dbd2d2a52d3a41edb05f052b6732d1806dd51bf01c39575b0f2c530b5fc24f1d
-        size: 51532054
+        url: https://github.com/OpenAEC-Foundation/open-bim-suite/releases/download/v2026.53.1/open-3d-viewer_2026.53.1_linux-x64.tar.gz
+        sha256: 26d7c74883baa658ce0b8ac5e36ba9f539f0c5ad9b50809a1482fde6f1e7c9ab
+        size: 145112008
       - type: extra-data
         filename: open-3d-viewer.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/OpenAEC-Foundation/open-bim-suite/releases/download/v2026.49.1/open-3d-viewer_2026.49.1_linux-arm64.tar.gz
-        sha256: 9b493193b0338aafbcf5d0f220fb670e9eb7a5ea781e4124b70364964b9d4b8b
-        size: 47147497
+        url: https://github.com/OpenAEC-Foundation/open-bim-suite/releases/download/v2026.53.1/open-3d-viewer_2026.53.1_linux-arm64.tar.gz
+        sha256: 3ea254ec538a85a6a600e17f693945d2321d7369b647f3dd66969131731ab15d
+        size: 134349976
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
