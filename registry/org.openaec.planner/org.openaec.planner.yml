@@ -53,9 +53,9 @@ modules:
         filename: open-planner-studio.deb
         only-arches:
           - x86_64
-        url: https://github.com/OpenAEC-Foundation/open-planner-studio/releases/download/v2026.50.0/Open.Planner.Studio_2026.50.0_amd64.deb
-        sha256: 1d3a332c51739d1683247a8b0f4f13ed1b15f9fba90e52d19d9a181273ceb0c5
-        size: 21224642
+        url: https://github.com/OpenAEC-Foundation/open-planner-studio/releases/download/v2026.53.0/Open.Planner.Studio_2026.53.0_amd64.deb
+        sha256: d1856424c7c651addfc90dd5b6aff4399007cace4c248ca93e6b2260f4c6f1c8
+        size: 22055350
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

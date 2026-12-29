@@ -74,16 +74,16 @@ modules:
         filename: zcode.deb
         only-arches:
           - x86_64
-        url: https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb
-        sha256: 789c58b5ab465ee3a088a27c49a0f0e9b1ee5bdf788610a2fb64547066d758da
-        size: 211974344
+        url: https://cdn-zcode.z.ai/zcode/electron/releases/4.2.3/linux-x64/ZCode-4.2.3-linux-x64.deb
+        sha256: 1d7dd15f8325d431b03d3a91591168d7753c9c8322b7a333ae700d601ca8cc0e
+        size: 212186012
       - type: extra-data
         filename: zcode.deb
         only-arches:
           - aarch64
-        url: https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-arm64/ZCode-4.2.0-linux-arm64.deb
-        sha256: 7396758096b1b78fcf74b6bff11ebd0e3945390d955cc038ce40034c640ad656
-        size: 205162816
+        url: https://cdn-zcode.z.ai/zcode/electron/releases/4.2.3/linux-arm64/ZCode-4.2.3-linux-arm64.deb
+        sha256: 100f49306a3df619b6d2bb556bf7555e2a899eb1ebc2b8cac277ac2178916d01
+        size: 205371956
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

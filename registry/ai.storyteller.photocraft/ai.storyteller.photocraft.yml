@@ -85,16 +85,16 @@ modules:
         filename: photocraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz
-        sha256: b8344bd7c7b98fdb3ce358ae973b39abd31da7e94408946a622e729c3b2a6e57
-        size: 201181571
+        url: https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-x86_64.tar.gz
+        sha256: 3fa2fd2bd61b9ed7703b2a7fabf7fe374d3dbf2318388fcf30605d076392038c
+        size: 257678602
       - type: extra-data
         filename: photocraft.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz
-        sha256: 1510d6d115514f8c43a935276d04558e9ac109c42b03a80f32824996331b93ea
-        size: 192646090
+        url: https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-aarch64.tar.gz
+        sha256: 0753be65ebcd8dff09de01ce4498232b17230e88925f7094bcd16e9f1fb0d79e
+        size: 247957150
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
