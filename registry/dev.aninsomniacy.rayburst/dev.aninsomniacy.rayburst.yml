@@ -92,9 +92,9 @@ modules:
         filename: rayburst.AppImage
         only-arches:
           - x86_64
-        url: https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.4-beta.2/Rayburst_4.1.4-beta.2_amd64.AppImage
-        sha256: 44148f21c9def8ca99745277157ce217dccde2068988b22a9bad1a722bc2cd31
-        size: 104393208
+        url: https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.4/Rayburst_4.1.4_amd64.AppImage
+        sha256: 6b3ab2dd4a01a4e78aea7ab313890efc9f3d905a91db8e09abd5c88f7538ae7d
+        size: 104430072
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

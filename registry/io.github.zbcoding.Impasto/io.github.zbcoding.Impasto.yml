@@ -42,9 +42,9 @@ modules:
         filename: impasto.zip
         only-arches:
           - x86_64
-        url: https://github.com/zbcoding/ImpastoPaint/releases/download/v0.8.1/Impasto-linux-dotnet-10.0.x.zip
-        sha256: eb5cccc3642cc9c5a8fe7c34bee6fcd58f7e6e693b63835b64c2d5022621bb15
-        size: 42351268
+        url: https://github.com/zbcoding/ImpastoPaint/releases/download/v0.8.3/Impasto-linux-dotnet-10.0.x.zip
+        sha256: 7be0e4e9f25d2cdf810bb4bdf6d5429d4de794be232cd4f4283cc5146f8e10dc
+        size: 42357106
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -45,9 +45,9 @@ modules:
         filename: openwhispr.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.5/OpenWhispr-1.12.5-linux-x64.tar.gz
-        sha256: 7713e9148f16d73756f6fdc57eb035ee849b2687079329caefa44545ef52eb86
-        size: 558726659
+        url: https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.8/OpenWhispr-1.12.8-linux-x64.tar.gz
+        sha256: 0134017eb135397fed47264302ea471390834a4b52d076cc0e6826f38c14f65b
+        size: 567987341
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
