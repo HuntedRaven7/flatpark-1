@@ -42,16 +42,16 @@ modules:
         filename: motty.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/t8y2/motty/releases/download/v0.5.19/motty-0.5.19-linux-amd64.tar.gz
-        sha256: 66facdc0cf3152e14ae8c9bcdeea738e909c5cbf21c151a722c536eb446bee2d
-        size: 30669983
+        url: https://github.com/t8y2/motty/releases/download/v0.5.23/motty-0.5.23-linux-amd64.tar.gz
+        sha256: 6a6c75f216e8a6aa3b2489a656494136b81c50c97903056ef7a60995a1b43a96
+        size: 31137256
       - type: extra-data
         filename: motty.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/t8y2/motty/releases/download/v0.5.19/motty-0.5.19-linux-arm64.tar.gz
-        sha256: ffacb8a118251f8b8f82cb9cc1f6a78af12ba7bf8a00a28966839902ab247a70
-        size: 28559531
+        url: https://github.com/t8y2/motty/releases/download/v0.5.23/motty-0.5.23-linux-arm64.tar.gz
+        sha256: 7d198aab053457ed97f1ee627f8deb930e9eeeb06110170237615b78763c784b
+        size: 29002045
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
