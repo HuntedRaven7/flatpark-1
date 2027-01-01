@@ -56,9 +56,9 @@ modules:
         filename: leaf-app.tar.xz
         only-arches:
           - x86_64
-        url: https://github.com/frandavid100/leaf/releases/download/v0.1.0-alpha.49/Leaf-0.1.0-alpha.49-flatpark-x86_64.tar.xz
-        sha256: 316435f62f47e88a4470198495b396ebacf2d4227e85e14c7f991209b06b1d18
-        size: 20395856
+        url: https://github.com/frandavid100/leaf/releases/download/v0.1.0-beta.4/Leaf-0.1.0-beta.4-flatpark-x86_64.tar.xz
+        sha256: 72b5cb49595f7a76aa40866420db84df40f6129d00e892e6e8cf7682d0b38f23
+        size: 21121020
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

@@ -36,16 +36,16 @@ modules:
         filename: notecraft.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-linux-x86_64.tar.gz
-        sha256: 177b02ddcb09eaae5ba01dc5d09fefb3aaffea6148f92597385a8cb867b361c3
-        size: 152158228
+        url: https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.47/notecraft-0.0.47-linux-x86_64.tar.gz
+        sha256: 9733c590a8becc84c21d5f53cf340e77300c4a2df2f3976145c734419e5277af
+        size: 169929634
       - type: extra-data
         filename: notecraft.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-linux-aarch64.tar.gz
-        sha256: 4b62fa693b8184f31af8f1c327c741dfd3c39dad07c9b8e4c7dfc58a618a0d2b
-        size: 152328389
+        url: https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.47/notecraft-0.0.47-linux-aarch64.tar.gz
+        sha256: ef65b27bac5735caddeefd92e2effef0fea5686cd73d5a3499f4d190a39b1a45
+        size: 170117468
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

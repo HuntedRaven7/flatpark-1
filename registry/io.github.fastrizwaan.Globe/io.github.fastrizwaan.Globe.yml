@@ -34,16 +34,16 @@ modules:
         filename: globe.tar.xz
         only-arches:
           - x86_64
-        url: https://github.com/fastrizwaan/Globe/releases/download/v0.8.0/globe-0.8.0-x86_64.tar.xz
-        sha256: c9e71295d8c16a909627c2966e452554939e05e9b53a5af0bfffc0e8af0bfffe
-        size: 70315036
+        url: https://github.com/fastrizwaan/Globe/releases/download/v0.11.2/globe-0.11.2-x86_64.tar.xz
+        sha256: fade9d3dcf48b49d2b204a0c9932629e55df5a71e42536dd04d1896bd3a752f6
+        size: 74935116
       - type: extra-data
         filename: globe.tar.xz
         only-arches:
           - aarch64
-        url: https://github.com/fastrizwaan/Globe/releases/download/v0.8.0/globe-0.8.0-aarch64.tar.xz
-        sha256: 4ebd05d2e75bc4784ff7f6eab895491657865ac8c19ad19ef33b42250f36a0df
-        size: 62521556
+        url: https://github.com/fastrizwaan/Globe/releases/download/v0.11.2/globe-0.11.2-aarch64.tar.xz
+        sha256: db8d029c5d26be0d7777cf543e98d698f67674a89d584e7aef92a8c6b3d8073b
+        size: 66131016
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

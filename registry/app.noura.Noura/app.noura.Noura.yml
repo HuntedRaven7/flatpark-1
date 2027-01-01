@@ -41,9 +41,9 @@ modules:
         filename: noura.deb
         only-arches:
           - x86_64
-        url: https://github.com/lobbystack/noura/releases/download/v0.8.2/noura_0.8.2_amd64.deb
-        sha256: 0c9d3b437696c74ff463837f2897f6b92167b6a80923ba6eae048fed3105309b
-        size: 69943438
+        url: https://github.com/lobbystack/noura/releases/download/v0.9.0/noura_0.9.0_amd64.deb
+        sha256: 6bd98ce6ba5ca14a90ce90f5ff46df7a7a14f519e2a940399d868006f4649a10
+        size: 73903750
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

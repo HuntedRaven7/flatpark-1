@@ -49,16 +49,16 @@ modules:
         filename: njmule.tar.xz
         only-arches:
           - x86_64
-        url: https://github.com/njMule/njMule/releases/download/v0.9.0/njmule-0.9.0-linux-x64.tar.xz
-        sha256: 885c0a98185c6ee32a0e5004e1ef588ef8185a8731ec83958152a7ebf1c51630
-        size: 12235000
+        url: https://github.com/njMule/njMule/releases/download/v0.11.0/njmule-0.11.0-linux-x64.tar.xz
+        sha256: 4e93edd82d53ebaf6ceee17ecd2e5818caa6fc9c5edfdc5fe38aaf5ad0e400db
+        size: 13375976
       - type: extra-data
         filename: njmule.tar.xz
         only-arches:
           - aarch64
-        url: https://github.com/njMule/njMule/releases/download/v0.9.0/njmule-0.9.0-linux-arm64.tar.xz
-        sha256: 4bba818a1fc7c8ae0d2e31f21433c5803951be8a976300dd8f907b904463d297
-        size: 11017712
+        url: https://github.com/njMule/njMule/releases/download/v0.11.0/njmule-0.11.0-linux-arm64.tar.xz
+        sha256: 5828b1b1cfa09aeacd9452e6a896b80533489b7313a8ef8a25f8f3652cc65863
+        size: 12035608
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
