@@ -39,16 +39,16 @@ modules:
         filename: popcornbox.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/fastrizwaan/PopcornBox/releases/download/5.6/popcornbox-5.6-x86_64.tar.gz
-        sha256: 01217d94814663d6519484eac9c1d15357f864bb017db09d6ccc9dbb808441df
-        size: 157308105
+        url: https://github.com/fastrizwaan/PopcornBox/releases/download/5.8/popcornbox-5.8-x86_64.tar.gz
+        sha256: 58441155c3291f07f316c127b0d56fbdb13b374246234633c28e7a4c3186806f
+        size: 172897160
       - type: extra-data
         filename: popcornbox.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/fastrizwaan/PopcornBox/releases/download/5.6/popcornbox-5.6-aarch64.tar.gz
-        sha256: 370dc3afa988943779a62e7d01e7afbc5ebdbe89ef180b599d40ae37c5dbd5ae
-        size: 152885793
+        url: https://github.com/fastrizwaan/PopcornBox/releases/download/5.8/popcornbox-5.8-aarch64.tar.gz
+        sha256: 8de1dd8c78a5cf96658befb1d16baa05a1708ab07596489119d452e9cc3c584d
+        size: 167873328
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh

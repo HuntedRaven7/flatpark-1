@@ -51,12 +51,12 @@ modules:
         sha256: 2725bd0a9925919b9b51739eea5f9e2bae91e83288108a9ad338b2e3a4435ee5
         size: 16725
       - type: extra-data
-        filename: attrs-26.1.0-py3-none-any.whl
+        filename: attrs-26.2.0-py3-none-any.whl
         only-arches:
           - x86_64
-        url: https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl
-        sha256: c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309
-        size: 67548
+        url: https://files.pythonhosted.org/packages/92/bc/6d77147126e7a81d55e070bd81afc89fdfaf515864afa20c1c63c4b9188b/attrs-26.2.0-py3-none-any.whl
+        sha256: 8ce5fc34601b12750c76ec11f80e940ae90a292b2f881d7f20a2a5a7a6a5f410
+        size: 70706
       - type: extra-data
         filename: beautifulsoup4-4.15.0-py3-none-any.whl
         only-arches:
@@ -100,12 +100,12 @@ modules:
         sha256: b8049f31d648732458a4b1c7b2e68b5ce90c7f033961990bf3dbfecfe688343c
         size: 6634523
       - type: extra-data
-        filename: fpdf2-2.9.0-py3-none-any.whl
+        filename: fpdf2-2.9.1-py3-none-any.whl
         only-arches:
           - x86_64
-        url: https://files.pythonhosted.org/packages/2f/b0/f0e770163d0e635c81e8ba117686e31c6b172715e1185ff00ea2eb0b2f3d/fpdf2-2.9.0-py3-none-any.whl
-        sha256: e57f9eb183a61bbfc1a16ccb3eb68654f9ef3de0d9a78e37015a0df2eb29ab89
-        size: 360586
+        url: https://files.pythonhosted.org/packages/28/69/7bc8915106db553448df1b4c699c97ea9b7e590648c658d69e7a661a414c/fpdf2-2.9.1-py3-none-any.whl
+        sha256: 439b5b4cdf6db032832dfb052a3ffaf9de26ea4aaffb920a5a56cafad9ccde57
+        size: 427140
       - type: extra-data
         filename: h11-0.16.0-py3-none-any.whl
         only-arches:
@@ -156,12 +156,12 @@ modules:
         sha256: 3f13156881f42fcff031398ef036691e3dad36fc6ccd9878a971d982d0ad758d
         size: 7981810
       - type: extra-data
-        filename: pycparser-3.12-py3-none-any.whl
+        filename: pycparser-3.13-py3-none-any.whl
         only-arches:
           - x86_64
-        url: https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl
-        sha256: a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
-        size: 62600
+        url: https://files.pythonhosted.org/packages/cc/88/e9432f1d81b57f103f0e83fe3885d095a3aea1ca4fc361f2411bbf0e3b58/pycparser-3.13-py3-none-any.whl
+        sha256: 45f3f62c019d9db141bffdf06f487b8c9407ba655e03e2718ef4e7f9b53b71d0
+        size: 64215
       - type: extra-data
         filename: pycurl-7.49.1-cp314-cp314-manylinux_2_28_x86_64.whl
         only-arches:
